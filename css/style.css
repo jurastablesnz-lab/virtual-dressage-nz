@@ -132,9 +132,12 @@ footer{background:var(--mid)}.ftag{display:none}
 .tag.live{background:rgba(46,242,194,.12);color:var(--mint);border-color:rgba(46,242,194,.5);text-transform:uppercase;letter-spacing:.14em}
 
 nav .logo .prod{margin-left:4px;padding:3px 9px;border-radius:999px;border:1px solid rgba(46,242,194,.35);font-size:.82rem;letter-spacing:-.01em;color:#fff}nav .logo .prod b{color:var(--mint)}
-.hero-word{display:block;height:56px;width:auto;margin:0 0 14px}
+.hero-word{display:block;height:56px;width:auto;margin:0 0 8px}
+.brand-motto{margin:0 0 16px;font-family:Inter,system-ui,sans-serif;font-style:italic;font-weight:400;font-size:1.18rem;letter-spacing:.01em;line-height:1.35;color:var(--mint)}
+.hero .brand-motto{font-size:1.18rem;color:var(--mint);max-width:none}
+footer .brand-motto{margin:4px 0 6px;font-size:1.05rem}
 .fword{width:min(520px,92%);border-radius:14px}
-@media(max-width:600px){.hero-word{height:42px}nav .logo .prod{font-size:.72rem;padding:2px 7px}}
+@media(max-width:600px){.hero-word{height:42px}nav .logo .prod{font-size:.72rem;padding:2px 7px}.brand-motto,.hero .brand-motto{font-size:1.05rem}footer .brand-motto{font-size:.98rem}}
 
 /* See XSalute in action */
 #in-action .in-action{display:flex;justify-content:center;align-items:center;gap:64px}
